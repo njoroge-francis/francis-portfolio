@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Francis Njoroge - Self-taught full-stack developer portfolio." />
+  <title>Francis Njoroge | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #0e0e0e;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #00f7ff;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      color: #ff00c8;
+    }
+
+    header {
+      background: linear-gradient(145deg, #1c1c1c, #292929);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 3rem;
+      color: #00f7ff;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      color: #ff00c8;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .about img {
+      max-width: 150px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 1rem;
+      border: 3px solid #00f7ff;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .project {
+      background: #1a1a1a;
+      padding: 1rem;
+      border-radius: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px #ff00c8aa;
+    }
+
+    .project h3 {
+      color: #00f7ff;
+      margin-bottom: 0.5rem;
+    }
+
+    .resume ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .resume li {
+      background: #2b2b2b;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      color: #fff;
+    }
+
+    .download-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      background: #00f7ff;
+      color: #0e0e0e;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .contact a {
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #111;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Francis Njoroge</h1>
+    <p>Self-taught full-stack dev building beautiful & fast websites.</p>
+  </header>
+
+  <section class="about">
+    <h2 class="section-title">About Me</h2>
+    <img src="your-photo.jpg" alt="Francis Njoroge Photo" />
+    <p>I’m a self-driven developer passionate about crafting responsive, accessible, and blazing-fast websites. From front-end to back-end, I thrive on learning and creating solutions that actually work.</p>
+  </section>
+
+  <section class="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="project">
+      <h3>DevConnect</h3>
+      <p>A professional portfolio website for developers to showcase work and connect.</p>
+    </div>
+    <div class="project">
+      <h3>WeatherScope</h3>
+      <p>A responsive weather app using live API data and animated icons.</p>
+    </div>
+    <div class="project">
+      <h3>TaskTrackr</h3>
+      <p>A clean and functional to-do list app with priority tags and status updates.</p>
+    </div>
+    <div class="project">
+      <h3>Blogify</h3>
+      <p>A modern, mobile-friendly blog template with semantic HTML5 structure.</p>
+    </div>
+    <div class="project">
+      <h3>ShopSmart</h3>
+      <p>A simple but stylish e-commerce product page layout with cart features.</p>
+    </div>
+    <div class="project">
+      <h3>InSight Dashboard</h3>
+      <p>An admin dashboard UI with charts, tables, and dark/light theme toggle.</p>
+    </div>
+    <div class="project">
+      <h3>FlexLanding</h3>
+      <p>A high-conversion marketing landing page for a tech startup.</p>
+    </div>
+  </section>
+
+  <section class="resume">
+    <h2 class="section-title">Resume & Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>Git & GitHub</li>
+      <li>Responsive Design</li>
+      <li>Web Accessibility</li>
+      <li>Python</li>
+      <li>Terminal/CLI</li>
+      <li>SEO Basics</li>
+      <li>UI/UX Fundamentals</li>
+      <li>Deployment (GitHub Pages)</li>
+    </ul>
+    <a href="resume.pdf" class="download-btn" download>Download Resume</a>
+  </section>
+
+  <section class="contact">
+    <h2 class="section-title">Contact</h2>
+    <a href="mailto:njorogef477@gmail.com">📧 njorogef477@gmail.com</a>
+    <a href="tel:+254115634345">📞 +254 115 634 345</a>
+    <a href="https://wa.me/254115634345">💬 WhatsApp</a>
+    <a href="https://github.com/njoroge-francis/heuyfrancis" target="_blank">🐙 GitHub Profile</a>
+  </section>
+
+  <footer>
+    &copy; 2025 Francis Njoroge. Crafted with pure HTML & CSS.
+  </footer>
+</body>
+
+</html>
